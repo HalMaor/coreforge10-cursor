@@ -1,5 +1,7 @@
 # CoreForge 10 — Cursor, Windsurf & VS Code MCP Wrapper (`v0.4.1`)
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/HalMaor/coreforge10-cursor/badge)](https://glama.ai/mcp/servers/HalMaor/coreforge10-cursor)
+
 Plain-text MIT-licensed MCP wrapper connecting **Cursor**, **Windsurf**, and **VS Code** to a locally installed **CoreForge 10 (`CF-10 v3.1.4`)** engine over `stdio`. Default server is the 2-tool `cf10-agent` (`cf10_multicore_status` and `cf10_multicore_batch`); `cf10-mcp` is used only as a fallback. Zero compiled engine binaries or proprietary source files are included in this repository.
 
 ## Quick Setup (macOS Apple Silicon & Linux `x86_64`)
@@ -24,6 +26,11 @@ Plain-text MIT-licensed MCP wrapper connecting **Cursor**, **Windsurf**, and **V
 - **Technical Whitepaper (Edition 4):** https://coreforge10.com/whitepaper/
 - **4-of-4 Co-Signed Public Claims Ledger (`v3.1.0` on macOS Apple M4, with per-lane scope and agreed limits):** https://coreforge10.com/cf10-claims.json
 - **Sibling Official Wrappers (`v0.4.1`):** [Claude](https://github.com/HalMaor/coreforge10-claude) · [OpenAI Codex](https://github.com/HalMaor/coreforge10-openai) · [Google Antigravity](https://github.com/HalMaor/coreforge10-antigravity) · [Gemini CLI](https://github.com/HalMaor/coreforge10-gemini-cli) · [xAI Grok](https://github.com/HalMaor/coreforge10-grok)
+
+## Glama MCP Directory Listing
+
+- **Glama Server Page:** https://glama.ai/mcp/servers/HalMaor/coreforge10-cursor
+- Browse `coreforge-cf10` tool schemas (`cf10_multicore_batch`, `cf10_multicore_status`), inspect quality metadata, and test MCP wire payloads with [Glama MCP Inspector](https://glama.ai/mcp/inspector).
 
 ## License & Legal
 
