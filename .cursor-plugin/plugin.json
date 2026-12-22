@@ -1,0 +1,11 @@
+{
+  "name": "coreforge-cf10",
+  "version": "0.5.0",
+  "description": "On-device CoreForge 10 with an offline MCP setup bridge. The sealed engine is installed after you approve setup.",
+  "author": {
+    "name": "Accurate Ventures LLC",
+    "email": "admin@coreforge10.com"
+  },
+  "license": "MIT",
+  "mcpServers": "./mcp.json"
+}
