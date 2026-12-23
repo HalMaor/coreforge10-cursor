@@ -1,7 +1,7 @@
 {
   "name": "coreforge-cf10",
-  "version": "0.5.0",
-  "description": "On-device CoreForge 10 with an offline MCP setup bridge. The sealed engine is installed after you approve setup.",
+  "version": "0.5.1",
+  "description": "On-device CoreForge 10 connector with offline MCP setup bridge, Agent Workload Guide, and free 14-day companion engine trial setup.",
   "author": {
     "name": "Accurate Ventures LLC",
     "email": "admin@coreforge10.com"
