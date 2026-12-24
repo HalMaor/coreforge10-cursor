@@ -1,4 +1,4 @@
-# CoreForge 10 — Cursor, Windsurf & VS Code MCP Wrapper (`v0.5.4`)
+# CoreForge 10 — Cursor, Windsurf & VS Code MCP Wrapper (`v0.5.5`)
 
 [![Glama MCP Server](https://glama.ai/mcp/servers/HalMaor/coreforge10-cursor/badge)](https://glama.ai/mcp/servers/HalMaor/coreforge10-cursor) [![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/coreforge10.coreforge-cf10?label=VS%20Code%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=coreforge10.coreforge-cf10) [![Open VSX](https://img.shields.io/open-vsx/v/coreforge10/coreforge-cf10?label=Open%20VSX)](https://open-vsx.org/extension/coreforge10/coreforge-cf10)
 
@@ -28,17 +28,18 @@ After a successful install, use the setup window if it opened. Otherwise run `"$
 
 Only count a verified output from the requested tool. If a reply is lost, inspect the output before trying again. See [the workload guide](AGENTS-GUIDE.md) for examples and limits.
 
-## What CoreForge 10 Excels At (Zero-Forensics Guide for Users & AI Agents)
+## Routing
 
-Your AI coding agent never needs to guess when to call `cf10_multicore_batch` vs. native editor tools:
+This package is the Cursor connector only. It is not the Grok, Claude, OpenAI, or Gemini plugin. Tag: `CF10_AGENT_CLIENT=cursor`.
 
-- **Documents, Office & Scanned PDFs (`2+` files or `8+` pages):** Local multi-core extraction & invoice/table reconciliation (`structured_doc_extract`).
-- **Screenshots & Vision OCR (`4+` images):** Parallel local OCR text extraction (`gpu_vision_ocr`) instead of expensive multimodal image tokens.
-- **Giant Logs, Nested JSON/JSONL & CSV (`5 MB+` to multi-GB):** Constant-memory `O(1)` streaming filter and reduction (`large_file_reduce`; SLA: `partner_compute`).
-- **HTML & Markdown Corpora (`10+` docs):** Clean RAG chunking & structured lead/table sinks (`document_chunk_extract`).
-- **Multi-File Search & Security Audits (`6+` files):** Synonym-expanded repo/JSONL search (`gpu_semantic_index`) and regex/AST/secret scans (`codebase_file_scan`).
-- **SQLite, Cloudflare D1 & GPU Spatial (`150k+` geo pairs):** CSV/JSON to SQLite & `<100 KB` D1 UPSERT SQL (`d1_sql_pack`, plus automatic zero-second-key unlock of companion `CF-10 DB-Stream`) and GPU Haversine matrices (`gpu_spatial_matrix`).
-- **When Native Tools Win (Skip CF-10):** Leave `1–5` small files, single-pattern `rg -n` lookups, existing project scripts, audio/video, and UI tasks to native tools.
+- Stay direct for 1-5 text files, a known symbol (`rg -n`), an existing efficient script, git, tests, one log line, and ordinary CSV or log totals.
+- Offload scanned or mixed PDFs, even one file, with `document_chunk_extract` and `text_output_path`.
+- Offload 6 or more PDF, DOCX, XLSX, or saved HTML files the same way. Under 6, `force_batch` only when the host cannot read the file.
+- At 4 or more text images, call `gpu_vision_ocr` with `text_output_path`.
+- A nested JSON/CSV/log of 128KB or more uses `large_file_reduce`. Check counts, groups, and `partial`.
+- Status only if the user asks, or setup failed. Cloud agents have no local binary: stay direct.
+
+The always-on rule is `rules/coreforge-cf10.mdc`. The skill loads on demand.
 
 ## Connect the editor
 

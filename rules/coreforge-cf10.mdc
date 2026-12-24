@@ -1,0 +1,10 @@
+---
+description: When to call local CoreForge 10, and when native Cursor tools stay the right path.
+alwaysApply: true
+---
+CF-10 >=3.1.0. Plugin 0.5.5. Tag cursor.
+Direct: 1-5 text files, known symbol (rg -n), existing efficient script, ordinary CSV/log totals.
+CF10: scanned/mixed PDFs; 6+ PDF/DOCX/XLSX/HTML; 4+ text images; nested logs >=128KB.
+force_batch only if the host cannot read the file, or the user asks.
+Read the handoff once. Do not reopen the source. Skip the long guide unless setup failed.
+Status only if asked. Cloud: no binary, stay direct.

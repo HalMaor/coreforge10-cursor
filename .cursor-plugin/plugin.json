@@ -1,11 +1,13 @@
 {
   "name": "coreforge-cf10",
-  "version": "0.5.4",
-  "description": "On-device CoreForge 10 connector with offline MCP setup bridge, Agent Workload Guide, and free 14-day companion engine trial setup.",
+  "version": "0.5.5",
+  "description": "On-device CoreForge 10 connector with a short always-on routing rule, on-demand skill, offline MCP setup bridge, and free 14-day companion engine trial setup.",
   "author": {
     "name": "Accurate Ventures LLC",
     "email": "admin@coreforge10.com"
   },
   "license": "MIT",
-  "mcpServers": "./mcp.json"
+  "rules": "rules/",
+  "skills": "skills/",
+  "mcpServers": "mcp.json"
 }
