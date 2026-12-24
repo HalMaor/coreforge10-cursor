@@ -1,6 +1,6 @@
 {
   "name": "coreforge-cf10",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "description": "On-device CoreForge 10 connector with offline MCP setup bridge, Agent Workload Guide, and free 14-day companion engine trial setup.",
   "author": {
     "name": "Accurate Ventures LLC",
