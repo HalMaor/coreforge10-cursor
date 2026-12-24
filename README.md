@@ -1,4 +1,4 @@
-# CoreForge 10 — Cursor, Windsurf & VS Code MCP Wrapper (`v0.5.2`)
+# CoreForge 10 — Cursor, Windsurf & VS Code MCP Wrapper (`v0.5.3`)
 
 [![Glama MCP Server](https://glama.ai/mcp/servers/HalMaor/coreforge10-cursor/badge)](https://glama.ai/mcp/servers/HalMaor/coreforge10-cursor) [![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/coreforge10.coreforge-cf10?label=VS%20Code%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=coreforge10.coreforge-cf10) [![Open VSX](https://img.shields.io/open-vsx/v/coreforge10/coreforge-cf10?label=Open%20VSX)](https://open-vsx.org/extension/coreforge10/coreforge-cf10)
 
