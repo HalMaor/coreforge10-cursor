@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "coreforge-cf10": {
+    "coreforge-cf10-cursor": {
       "type": "stdio",
       "command": "node",
       "args": [

@@ -1,11 +1,13 @@
 {
-  "name": "coreforge-cf10",
-  "version": "0.5.4",
-  "description": "On-device CoreForge 10 connector with offline MCP setup bridge, Agent Workload Guide, and free 14-day companion engine trial setup.",
+  "name": "coreforge-cf10-cursor",
+  "version": "0.6.0",
+  "description": "Cursor-only CoreForge 10 plugin. Isolated from the Grok, Claude, OpenAI, and Gemini connectors. Always-on rule plus on-demand skill. MCP tag cursor.",
   "author": {
     "name": "Accurate Ventures LLC",
     "email": "admin@coreforge10.com"
   },
   "license": "MIT",
-  "mcpServers": "./mcp.json"
+  "rules": "rules/",
+  "skills": "skills/",
+  "mcpServers": "mcp.json"
 }
